@@ -9,8 +9,8 @@ npm init
 npm install express morgan
 npm install -D nodemon
 npm install -D typescript @types/node ts-node
-npx gitignore Node
 git init
+npx gitignore Node
 ````
 
 ## IDE (Sublime Text) Help
