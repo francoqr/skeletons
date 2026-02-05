@@ -1,0 +1,45 @@
+{
+  "name": "express-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+	"dev:server": "nodemon index.js --watch .env",
+	"dev:client": "vite build --watch",
+	"dev1": "concurrently --kill-others -c cyan,green \"npm:dev:server\" \"npm:dev:client\"",
+	"dev2": "npx vite build && npx nodemon index.js",
+    "dev": "npx nodemon --verbose --ext js,ejs,html,css",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "francoqr",
+  "license": "MIT",
+  "dependencies": {
+   "dependencies": {
+     "dotenv": "^17.2.3",
+     ...
+   },
+   "devDependencies": {
+     "@types/node": "^25.0.0",
+     "@vitejs/plugin-react": "^5.1.2",
+     "concurrently": "^9.2.1",
+     "nodemon": "^3.1.11",
+     ...
+   }
+    "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "morgan": "^1.10.1",
+    "pg": "^8.17.1",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.0",
+    "@vitejs/plugin-react": "^5.1.2",
+    "nodemon": "^3.1.11",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1"
+  }
+}
